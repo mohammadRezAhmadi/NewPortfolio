@@ -1,154 +1,45 @@
+// Content and translations are intentionally separate from UI / motion.
 export const profile = {
-  name: 'محمدرضا احمدی',
-  title: 'توسعه‌دهنده و طراح وبسایت',
-  location: 'ایران ، مشهد',
-  email: 'mohammadahmadicoder@gmail.com',
-  github: 'https://github.com/mohammadRezAhmadi',
-  linkedin: 'https://www.linkedin.com/in/mhmrez/',
-  resumeUrl: '/cv.pdf',
-  avatar: "./mhmrez.jpg",
-  typewriterTexts: [
-    'توسعه‌دهنده فرانت‌اند',
-    'طراح رابط کاربری مدرن',
-    'طراح سایت های فروشگاهی',
-    'طراح سایت های فروشگاهی',
-  ],
-  bio: `من یک طراح و توسعه‌دهنده وب با بیش از ۴ سال تجربه در زمینه طراحی وب‌سایت‌های شرکتی و فروشگاهی، توسعه وردپرس و بهینه‌سازی سئو هستم. تمرکز من بر ارائه وب‌سایت‌هایی سریع، مدرن و کاربرمحور است که علاوه بر طراحی حرفه‌ای، به رشد کسب‌وکار، افزایش فروش و بهبود حضور آنلاین برندها کمک کنند.
-`
+  name: {fa:'محمدرضا احمدی',en:'Mohammadreza Ahmadi'},
+  email:'mohammadahmadicoder@gmail.com',
+  github:'https://github.com/mohammadRezAhmadi',
+  linkedin:'https://www.linkedin.com/in/mhmrez/',
+  avatar:'mhmrez.jpg', resume:'cv.pdf',
+  location:{fa:'مشهد، ایران',en:'Mashhad, Iran'},
+  bio:{
+    fa:'من طراح و توسعه‌دهنده وب با بیش از چهار سال تجربه در توسعه وردپرس، طراحی وب‌سایت‌های شرکتی و فروشگاهی و بهینه‌سازی سئو هستم. تمرکزم روی ساخت تجربه‌های سریع، کاربردی و خوش‌ساختی است که به رشد واقعی کسب‌وکارها کمک می‌کنند.',
+    en:'I’m a web designer and developer with over four years of experience creating business and e-commerce websites, developing for WordPress and optimizing for search. I focus on building fast, purposeful digital experiences that help businesses grow.'
+  }
 };
-
-export const navItems = [
-  { id: 'hero', label: 'خانه' },
-  { id: 'skills', label: 'مهارت‌ها' },
-  { id: 'experience', label: 'سوابق' },
-  { id: 'projects', label: 'پروژه‌ها' },
-  { id: 'contact', label: 'تماس' },
-];
-
-export const skillTags = [
-  'HTML5',
-  'CSS3',
-  'JavaScript',
-  'Tailwind CSS',
-  'Vite',
-  'Git',
-  'Figma',
-  'REST API',
-  'SPA',
-  "Wordpress",
-  "WooCammerce",
-  "Elementor",
-  "SEO"
-];
-
-export const skillBars = [
-  { name: 'توسعه فرانت‌اند', level: 92 },
-  { name: 'طراحی واکنش‌گرا', level: 95 },
-  { name: 'جاوااسکریپت ', level: 88 },
-  { name: 'بهینه‌سازی عملکرد و سرعت سایت', level: 85 },
-  { name: 'امنیت وبسایت', level: 90 },
-  { name: 'افزایش فروش و سعو وبسایت', level: 90 },
-];
-
-export const experiences = [
-  {
-    period: '1405 — اکنون',
-    role: 'طراح و توسعه‌دهنده وب – فریلنسر',
-    company: 'فریلنسر',
-    description:
-      'طراحی و توسعه وب‌سایت‌های اختصاصی و وردپرسی برای کسب‌وکارها و برندهای مختلف؛ از طراحی رابط کاربری و پیاده‌سازی صفحات تا راه‌اندازی فروشگاه اینترنتی، بهینه‌سازی سرعت، سئو و پشتیبانی فنی.',
-    tags: ['Wordpress', 'SEO' , 'Elementor' , "Html , Css" , "gasp - threeJs" , "React Js" , "Shadcn" , "tailwindCss"],
-  },
-  {
-    period: '1405 — اکنون',
-    role: 'وبمستر وبسایت پروشات استور',
-    company: 'کارخانه کیمیا',
-    description:
-      'پشتیبان و توسعه دهنده سئو و امنیت و بهبود سرعت وبسایت proshutstore.ir',
-    tags: ['Wordpress', 'SEO', 'WooCommerce' , 'Elementor'],
-  },
-  {
-    period: '1403 — 1404',
-    role: 'توسعه‌دهنده فرانت‌اند',
-    company: 'داده گستران پژواک آریا',
-    description:
-      ' طراحی وبسایت های دولتی ، وبسایت های بیمه ، وبسایت نمایشگاه بزرگ تهران ، وبسایت برای زائرین اما رضا و فروشگاهی. ',
-    tags: ['Javascript', 'Jquery', 'html , css'],
-  },
-  {
-    period: '1401 — 1402',
-    role: 'کارآموز وردپرس',
-    company: 'آذران صنعت',
-    description:
-      'یاد گیری طراحی وبسایت با Elementor و طراحی لندینگ های اختصاصی و تولید محتوا متنی',
-    tags: ['WordPress', 'Css', 'Elementor'],
-  },
-  {
-    period: '1400 — 1401',
-    role: 'کارآموز بلاکچین',
-    company: 'Archie',
-    description:
-      'طراحی قراردادهای هوشمند بر بستر بلاکچین و دپلوی توکن ها و NFT ها',
-    tags: ['Solidity', 'Muka', 'NFT'  , "BlockChain"],
-  },
-];
-
-const svgFont = 'Vazirmatn, Tahoma, sans-serif';
-
-function projectImage(title, color1, color2) {
-  return (
-    'data:image/svg+xml,' +
-    encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="400" height="240" viewBox="0 0 400 240"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:${color1}"/><stop offset="100%" style="stop-color:${color2}"/></linearGradient></defs><rect fill="url(#g)" width="400" height="240"/><text x="200" y="125" text-anchor="middle" fill="white" font-family="${svgFont}" font-size="20">${title}</text></svg>`)
-  );
-}
-
 export const projects = [
-  {
-    title: 'فروشگاه اینترنتی قهوه تبریزی',
-    description: 'فروشگاه انلاین قهوه تبریزی ',
-    image: projectImage('فروشگاه آنلاین', '#7c3aed', '#db2777'),
-    photo: "./tabrizi-coffee.png",
-    tags: ['Worpress', 'Elementor', 'JetEngine' , "Css"],
-    link: 'https://tabrizicoffee.ir',
-  },
-  {
-    title: 'فروشگاه اینترنتی پروشات',
-    description: 'فروشگاه آنلاین با سبد خرید، درگاه پرداخت ، سیستم پیامکی برای مشتری و ادمین وبسایت و امکانات دیگر..',
-    image: projectImage('فروشگاه آنلاین', '#7c3aed', '#db2777'),
-    photo: "./proshutstore.png",
-    tags: ['Worpress', 'Elementor', 'JetEngine' , "Css"],
-    link: 'https://proshutstore.ir',
-  },
-  {
-    title: 'وبسایت فروشگاهی شومال',
-    description: 'وبسایت فروشگاهی و چند فروشندگی و با امکان محاسبه موقعیت جغرافیایی',
-    image: projectImage('فروشگاه شومال', 'Showmall.png',),
-    photo:"Showmall.png",
-    tags: ['Js', 'Leaflet', 'Css'],
-    link: 'https://showmall.ir/home1.axd',
-  },
-  {
-    title: 'پروژه پایانی دانشگاه',
-    description: 'پروژه برگزاری جشنواره و مسابقه برای دانشجویان توسط مدیران دانشگاه و قابلیت تعریف امتیاز و امکان چت زنده و ایجاد گروه با دانشجویان و مدیران',
-    image: projectImage('برگزاری مسابقه', '#0284c7', '#059669'),
-    photo:"./university.png",
-    tags: ['Js', 'Firebase', 'API' , "React" , "Tailwind Css"],
-    link: 'https://customer-club-univercity.vercel.app/',
-  },
-  {
-    title: 'رزومه آنلاین',
-    description: 'پورتفولیوی شخصی تعاملی با انیمیشن‌های روان و طراحی واکنش‌گرا.Spa طراحی شده یا سرعت بسیار بالا',
-    image: projectImage('رزومه آنلاین', '#d97706', '#dc2626'),
-    photo:"portfolio.png",
-    tags: ['React', 'Tailwind', 'Chartjs' , 'React-Router-dom'],
-    link: 'https://portfolio-beige-tau-46.vercel.app/',
-  },
-  {
-    title: 'صفحه لندینگ و صفحات ثبت نام',
-    description: 'طراحی صفحه اول سایت نمایشگاه بزرگ تهران با انیمیشن های متعدد و طراحی صفحات ثبت نام غرفه و غیره',
-    image: projectImage('ایران اکسپو', './Iranexpo.png'),
-    photo: "Iranexpo.png",
-    tags: ['Jquery', 'Css', 'OwlCarousel' , 'JS'],
-    link: 'http://expotechs.ir/home.axd',
-  },
+  {id:'kimiya', type:'commerce', image:'Kimiya-co.webp', color:'#47a6a0', link:'https://kimiya-co.com/', name:{fa:'کارخانه کیمیا',en:'Kimiya Factory'}, category:{fa:'فروشگاه اینترنتی / بهینه‌سازی',en:'E-commerce / Optimization'}, desc:{fa:'بهینه سازی SEO ، سرعت و امنیت وبسایت.',en:'Managing and optimizing the corporate website of Kimiya, a professional workwear manufacturer specializing in medical, industrial, and hospitality uniforms. My responsibilities include technical SEO, content strategy, on-page optimization, website maintenance, performance optimization, and analytics, with a focus on increasing organic visibility and generating qualified business leads.'}, tags:["WordPress" , "Technical SEO" , "Content Strategy" , "Google Search Console" , "Performance Optimization"]},
+  {id:'proshut', type:'commerce', image:'proshutstore.webp', color:'#173049', link:'https://proshutstore.ir', name:{fa:'پروشات استور',en:'Proshut Store'}, category:{fa:'فروشگاه اینترنتی / بهینه‌سازی',en:'E-commerce / Optimization'}, desc:{fa:'فروشگاه اینترنتی پوشاک کار با سبد خرید، درگاه پرداخت و سیستم پیامکی مشتری و مدیر سایت.',en:'A workwear e-commerce website with cart, payment gateway and SMS notifications for customers and administrators.'}, tags:['WordPress','WooCommerce','Elementor','SEO' , 'Wordfence' , 'Performance Optimization']},
+  {id:'tabrizi', type:'commerce', image:'tabrizi-coffee.webp', color:'#49302b', link:'https://tabrizicoffee.ir', name:{fa:'قهوه تبریزی',en:'Tabrizi Coffee'}, category:{fa:'فروشگاه اینترنتی',en:'E-commerce'}, desc:{fa:'طراحی فروشگاه آنلاین قهوه تبریزی، با تمرکز بر تجربه خرید و ساخت صفحات فروشگاهی.',en:'An online coffee store, designed around the shopping experience and custom storefront pages.'}, tags:['WordPress','Elementor','JetEngine','CSS']},
+  {id:'showmall',type:'commerce', image:'Showmall.webp',color:'#1e364a', link:'https://showmall.ir/home1.axd', name:{fa:'شومال',en:'Showmall'},category:{fa:'فروشگاه چندفروشندگی',en:'Multi-vendor marketplace'},desc:{fa:'وب‌سایت فروشگاهی چندفروشندگی با قابلیت محاسبه موقعیت جغرافیایی.',en:'A multi-vendor e-commerce website with geolocation functionality.'},tags:['JavaScript','Leaflet','CSS']},
+  {id:'university',type:'app',image:'university.webp',color:'#28365b',link:'https://customer-club-univercity.vercel.app/',name:{fa:'پلتفرم دانشگاهی',en:'University platform'},category:{fa:'وب‌اپلیکیشن / پروژه پایانی',en:'Web app / University project'},desc:{fa:'سامانه برگزاری جشنواره و مسابقه دانشجویان با امتیازدهی، چت زنده و ایجاد گروه بین دانشجویان و مدیران.',en:'A university festival and competition platform with scoring, live chat, and student and administrator groups.'},tags:['React','Firebase','API','Tailwind CSS']},
+  {id:'expo',type:'website',image:'Iranexpo.webp',color:'#392d4f',link:'http://expotechs.ir/home.axd',name:{fa:'ایران اکسپو',en:'Iran Expo'},category:{fa:'لندینگ / ثبت‌نام',en:'Landing / Registration'},desc:{fa:'طراحی صفحه اصلی نمایشگاه بزرگ تهران با انیمیشن و صفحات ثبت‌نام غرفه‌ها.',en:'Animated landing page for the Tehran exhibition, with dedicated booth registration pages.'},tags:['JavaScript','jQuery','CSS','Owl Carousel']},
+  {id:'portfolio',type:'website',image:'portfolio.webp',color:'#45332d',link:'https://portfolio-beige-tau-46.vercel.app/',name:{fa:'رزومه آنلاین',en:'Online résumé'},category:{fa:'پورتفولیو / SPA',en:'Portfolio / SPA'},desc:{fa:'نسخه‌ای از پورتفولیوی تعاملی با طراحی واکنش‌گرا و انیمیشن‌های روان.',en:'An earlier interactive portfolio with responsive design and motion.'},tags:['React','Tailwind CSS','Chart.js','React Router']},
 ];
+export const experiences = [
+  {period:{fa:'۱۴۰۵ — اکنون',en:'1405 SH (2026) — Present'},role:{fa:'طراح و توسعه‌دهنده وب',en:'Freelance web designer & developer'},company:{fa:'فریلنسر',en:'Freelance'},desc:{fa:'طراحی و توسعه وب‌سایت‌های اختصاصی و وردپرسی؛ از رابط کاربری تا فروشگاه، سرعت، سئو و پشتیبانی فنی.',en:'Designing and building custom and WordPress websites, from UI and storefronts to performance, SEO and technical support.'},tags:['WordPress','SEO','Elementor','GSAP','Three.js','React','Tailwind CSS']},
+  {period:{fa:'۱۴۰۵ — اکنون',en:'1405 SH (2026) — Present'},role:{fa:'وبمستر وبسایت کیمیا',en:'Webmaster, Kimiya-co'},company:{fa:'کارحانه کیمیا',en:'Kimiya Factory'},desc:{fa:'توسعه و پشتیبانی پروشات استور با تمرکز بر سئو، امنیت و بهبود سرعت سایت.',en:'Developing and maintaining Kimiya, focusing on SEO, website security and performance.'},tags:['WordPress','SEO','Elementor','WooCommerce' , 'Wordfence']},
+  {period:{fa:'۱۴۰۵ — اکنون',en:'1405 SH (2026) — Present'},role:{fa:'وبمستر پروشات استور',en:'Webmaster, Proshut Store'},company:{fa:'کارخانه پروشات',en:'Proshut Factory'},desc:{fa:'توسعه و پشتیبانی پروشات استور با تمرکز بر سئو، امنیت و بهبود سرعت سایت.',en:'Developing and maintaining Proshut Store, focusing on SEO, website security and performance.'},tags:['WordPress','SEO','WooCommerce','Elementor' , 'Wordfence']},
+  {period:{fa:'۱۴۰۳ — ۱۴۰۴',en:'1403–1404 SH (2024–26)'},role:{fa:'توسعه‌دهنده فرانت‌اند',en:'Front-end developer'},company:{fa:'داده گستران پژواک آریا',en:'Dadeh Gostaran Pejvak Aria'},desc:{fa:'طراحی وب‌سایت‌های دولتی، بیمه، نمایشگاه تهران، خدمات زائران و فروشگاه‌های اینترنتی.',en:'Building public-sector, insurance, Tehran exhibition, pilgrim services and e-commerce websites.'},tags:['JavaScript','jQuery','HTML','CSS']},
+  {period:{fa:'۱۴۰۱ — ۱۴۰۲',en:'1401–1402 SH (2022–24)'},role:{fa:'کارآموز وردپرس',en:'WordPress intern'},company:{fa:'آذران صنعت',en:'Azaran Sanat'},desc:{fa:'یادگیری طراحی با المنتور، ساخت لندینگ‌های اختصاصی و تولید محتوای متنی.',en:'Learning Elementor development, building custom landing pages and creating written content.'},tags:['WordPress','CSS','Elementor']},
+  {period:{fa:'۱۴۰۰ — ۱۴۰۱',en:'1400–1401 SH (2021–23)'},role:{fa:'کارآموز بلاکچین',en:'Blockchain intern'},company:{fa:'Archie',en:'Archie'},desc:{fa:'طراحی قراردادهای هوشمند و دیپلوی توکن‌ها و NFTها.',en:'Designing smart contracts and deploying tokens and NFTs.'},tags:['Solidity','NFT','Blockchain']},
+];
+// Jalali years span two Gregorian years; original dates are retained below.
+export const capabilities=[
+ {index:'01',title:{fa:'توسعه فرانت‌اند',en:'Front-end development'},desc:{fa:'رابط‌های‌ واکنش‌گرا، پیاده‌سازی دقیق طرح و تجربه‌های تعاملی با کد تمیز.',en:'Responsive interfaces, precise implementation and interactive experiences with clean code.'},tags:['React','JavaScript','HTML5','CSS','Tailwind CSS','GSAP','Vite','Three.js']},
+ {index:'02',title:{fa:'طراحی و تجربه کاربری',en:'UI & digital design'},desc:{fa:'طراحی رابط واضح و جذاب، از ایده‌پردازی تا جزئیات تعامل و حرکت.',en:'Clear, expressive interfaces, from concept to interaction and motion details.'},tags:['Figma','UI Design','Responsive Design','Motion']},
+ {index:'03',title:{fa:'وردپرس و فروشگاه',en:'WordPress & commerce'},desc:{fa:'ساخت فروشگاه‌ها و وب‌سایت‌های شرکتی با ساختار قابل توسعه و تجربه خرید روان.',en:'Business sites and online stores with scalable structure and intuitive shopping flows.'},tags:['WordPress','WooCommerce','Elementor','REST API']},
+ {index:'04',title:{fa:'سئو و عملکرد',en:'SEO & performance'},desc:{fa:'بهینه‌سازی فنی، سرعت و ساختار محتوا برای تجربه بهتر کاربران و دیده‌شدن در جست‌وجو.',en:'Technical optimization, speed and content structure for better usability and search visibility.'},tags:['Technical SEO','Performance','Web Security','Git']},
+];
+export const copy = {
+ fa:{
+  title:'محمدرضا احمدی | طراحی و توسعه وب',description:'پورتفولیوی محمدرضا احمدی، طراح و توسعه‌دهنده وب؛ نمونه‌کارهای فرانت‌اند، وردپرس، فروشگاه اینترنتی و سئو.',nav:['مهارت‌ها','نمونه‌کارها','سوابق','تماس'],skip:'رفتن به محتوای اصلی',menu:'منو',theme:'تغییر حالت روشن و تاریک',language:'English',langLabel:'English version',availability:'آماده همکاری',heroKicker:'طراح و توسعه‌دهنده مستقل وب',hero:['طراحی با هدف.','توسعه با دقت.'],heroSub:'از ایده تا تجربه دیجیتال.',workCta:'مشاهده نمونه‌کارها',cv:'دریافت رزومه',scroll:'اسکرول برای کشف بیشتر',years:'سال تجربه',completed:'پروژه انجام‌شده',portrait:'تصویر محمدرضا احمدی',heroNote:'طراحی / توسعه / رشد',projectKicker:'نمونه‌کارهای منتخب',projectHeading:'کارهایی که ساخته‌ام.',projectIntro:'چند نمونه از طراحی‌ها و توسعه‌هایی که روی آن‌ها کار کرده‌ام. از فروشگاه‌های واقعی تا وب‌اپلیکیشن و لندینگ.',filters:['همه','فروشگاهی','وب‌اپلیکیشن','وب‌سایت'],visit:'مشاهده پروژه',projectCount:'پروژه',aboutKicker:'درباره من',aboutHeading:'زیبایی ظاهری، عملکرد واقعی.',aboutNote:'از طراحی رابط تا توسعه و سئو، نگاهم به کل تجربه است.',skillsKicker:'مهارت‌ها',skillsHeading:'مهارت‌ها و ابزارهای من.',skillsIntro:'از توسعه فرانت‌اند و طراحی رابط کاربری تا وردپرس و سئو؛ ابزارهایی که با آن‌ها تجربه‌های دیجیتال می‌سازم.',experienceKicker:'مسیر حرفه‌ای',experienceHeading:'از یادگیری تا ساختن.',experienceIntro:'مروری بر تجربه‌های کاری و تخصص‌هایی که در این مسیر به دست آورده‌ام.',contactKicker:'بیا همکاری کنیم',contactHeading:['ایده‌ای داری؟','بیا بسازیمش.'],contactText:'برای طراحی، توسعه یا بهبود وب‌سایتت، خوشحال می‌شوم درباره پروژه‌ات صحبت کنیم.',emailMe:'ارسال ایمیل',copyEmail:'کپی ایمیل',copied:'کپی شد',copyError:'امکان کپی نبود؛ ایمیل را انتخاب کن.',back:'بازگشت به بالا',footer:'طراحی و توسعه با دقت.',languageChange:'تغییر زبان',progress:'پیشرفت مطالعه'
+ },
+ en:{
+  title:'Mohammadreza Ahmadi | Web Designer & Developer',description:'Portfolio of Mohammadreza Ahmadi, web designer and developer specializing in front-end, WordPress, e-commerce and SEO.',nav:['Expertise','Work','Experience','Contact'],skip:'Skip to content',menu:'Menu',theme:'Toggle light and dark mode',language:'فارسی',langLabel:'نسخه فارسی',availability:'Available for work',heroKicker:'Independent web designer & developer',hero:['Design with purpose.','Build with precision.'],heroSub:'From an idea to a digital experience.',workCta:'Explore selected work',cv:'Download résumé',scroll:'Scroll to explore',years:'Years of experience',completed:'Completed projects',portrait:'Portrait of Mohammadreza Ahmadi',heroNote:'DESIGN / DEVELOPMENT / GROWTH',projectKicker:'Selected work',projectHeading:'Things I’ve built.',projectIntro:'A selection of real projects I’ve designed and developed, from online stores to web applications and landing pages.',filters:['All','E-commerce','Web apps','Websites'],visit:'View project',projectCount:'projects',aboutKicker:'About me',aboutHeading:'Made to look good. Built to work.',aboutNote:'From interface design to development and SEO, I care about the whole experience.',skillsKicker:'Expertise',skillsHeading:'My skills & tech stack.',skillsIntro:'From front-end development and digital design to WordPress and SEO. These are the tools I use to build digital experiences.',experienceKicker:'Experience',experienceHeading:'Learning by building.',experienceIntro:'A look at my professional journey and the skills I’ve developed along the way.',contactKicker:'Let’s collaborate',contactHeading:['Have an idea?','Let’s build it.'],contactText:'If you need to design, build or improve a website, I’d love to hear about your project.',emailMe:'Send an email',copyEmail:'Copy email',copied:'Copied',copyError:'Copy unavailable; please select the address.',back:'Back to top',footer:'Designed and developed with care.',languageChange:'Change language',progress:'Reading progress'
+ }
+};
