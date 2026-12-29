@@ -1,0 +1,97 @@
+ .gitignore                                         |   6 [32m+[m
+ README.md                                          |  56 [32m+[m[31m-[m
+ __MACOSX/._README.md                               | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._dist                                    | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._index.html                              | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._package-lock.json                       | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._package.json                            | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._postcss.config.js                       | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._public                                  | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._src                                     | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._tailwind.config.js                      | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/._vite.config.js                          | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/._.DS_Store                          | Bin [31m120[m -> [32m0[m bytes
+ __MACOSX/dist/._assets                             | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/._fonts                              | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/._index.html                         | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/._resume.pdf                         | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/assets/._index-DGMoIXFA.js           | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/assets/._index-Y4TgI4i1.css          | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/fonts/._Vazirmatn-Bold.woff2         | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/fonts/._Vazirmatn-ExtraBold.woff2    | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/fonts/._Vazirmatn-Medium.woff2       | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/fonts/._Vazirmatn-Regular.woff2      | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/dist/fonts/._Vazirmatn-SemiBold.woff2     | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/._fonts                            | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/._resume.pdf                       | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/fonts/._Vazirmatn-Bold.woff2       | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/fonts/._Vazirmatn-ExtraBold.woff2  | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/fonts/._Vazirmatn-Medium.woff2     | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/fonts/._Vazirmatn-Regular.woff2    | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/public/fonts/._Vazirmatn-SemiBold.woff2   | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/._.DS_Store                           | Bin [31m120[m -> [32m0[m bytes
+ __MACOSX/src/._data                                | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/._icons.js                            | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/._main.js                             | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/._sections                            | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/._style.css                           | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/data/._content.js                     | Bin [31m163[m -> [32m0[m bytes
+ __MACOSX/src/sections/._render.js                  | Bin [31m163[m -> [32m0[m bytes
+ dist/.DS_Store                                     | Bin [31m6148[m -> [32m0[m bytes
+ dist/Iranexpo.png                                  | Bin [31m0[m -> [32m763264[m bytes
+ dist/Iranexpo.webp                                 | Bin [31m0[m -> [32m72138[m bytes
+ dist/Showmall.png                                  | Bin [31m0[m -> [32m566389[m bytes
+ dist/Showmall.webp                                 | Bin [31m0[m -> [32m46726[m bytes
+ .../estedad-arabic-wght-normal-C3QqtlZd.woff2      | Bin [31m0[m -> [32m54236[m bytes
+ .../estedad-extra-wght-normal-BDmA8TJI.woff2       | Bin [31m0[m -> [32m13060[m bytes
+ .../estedad-latin-ext-wght-normal-Gq0BphFt.woff2   | Bin [31m0[m -> [32m33544[m bytes
+ .../estedad-latin-wght-normal-B8hOPvoF.woff2       | Bin [31m0[m -> [32m27848[m bytes
+ .../estedad-vietnamese-wght-normal-cKX0f70z.woff2  | Bin [31m0[m -> [32m6892[m bytes
+ dist/assets/index-DGMoIXFA.js                      | 173 [31m-----[m
+ dist/assets/index-Y4TgI4i1.css                     |   1 [31m-[m
+ dist/assets/main-B-xbUuz-.js                       |  29 [32m+[m
+ dist/assets/main-VTrtam4G.css                      |   1 [32m+[m
+ .../manrope-cyrillic-wght-normal-CxyjsQmI.woff2    | Bin [31m0[m -> [32m13676[m bytes
+ .../manrope-extra-wght-normal-3zZWPSWo.woff2       | Bin [31m0[m -> [32m5868[m bytes
+ .../manrope-greek-wght-normal-v5EedjdI.woff2       | Bin [31m0[m -> [32m8664[m bytes
+ .../manrope-latin-ext-wght-normal-pZew50i2.woff2   | Bin [31m0[m -> [32m14432[m bytes
+ .../manrope-latin-wght-normal-DJf-PKTH.woff2       | Bin [31m0[m -> [32m23588[m bytes
+ .../manrope-vietnamese-wght-normal-DbIfQeFN.woff2  | Bin [31m0[m -> [32m7832[m bytes
+ dist/cv.pdf                                        | Bin [31m0[m -> [32m731895[m bytes
+ dist/en/index.html                                 | 100 [32m+++[m
+ dist/favicon.svg                                   |   1 [32m+[m
+ dist/index.html                                    | 141 [32m++[m[31m--[m
+ dist/mhmrez.jpg                                    | Bin [31m0[m -> [32m91012[m bytes
+ dist/portfolio.png                                 | Bin [31m0[m -> [32m740296[m bytes
+ dist/portfolio.webp                                | Bin [31m0[m -> [32m53962[m bytes
+ dist/proshutstore.png                              | Bin [31m0[m -> [32m1210479[m bytes
+ dist/proshutstore.webp                             | Bin [31m0[m -> [32m50108[m bytes
+ dist/resume.pdf                                    |  36 [31m-[m
+ dist/tabrizi-coffee.png                            | Bin [31m0[m -> [32m393345[m bytes
+ dist/tabrizi-coffee.webp                           | Bin [31m0[m -> [32m37860[m bytes
+ dist/university.png                                | Bin [31m0[m -> [32m215496[m bytes
+ dist/university.webp                               | Bin [31m0[m -> [32m23698[m bytes
+ en/index.html                                      | 105 [32m+++[m
+ index.html                                         | 150 [32m+++[m[31m--[m
+ package-lock.json                                  |  29 [32m+[m
+ package.json                                       |  12 [32m+[m[31m-[m
+ postcss.config.js                                  |   7 [32m+[m[31m-[m
+ public/Iranexpo.webp                               | Bin [31m0[m -> [32m72138[m bytes
+ public/Kimiya-co.webp                              | Bin [31m0[m -> [32m326710[m bytes
+ public/Showmall.webp                               | Bin [31m0[m -> [32m46726[m bytes
+ public/favicon.svg                                 |   1 [32m+[m
+ public/mhmrez.jpg                                  | Bin [31m63637[m -> [32m91012[m bytes
+ public/portfolio.webp                              | Bin [31m0[m -> [32m53962[m bytes
+ public/proshutstore.webp                           | Bin [31m0[m -> [32m50108[m bytes
+ public/tabrizi-coffee.webp                         | Bin [31m0[m -> [32m37860[m bytes
+ public/university.webp                             | Bin [31m0[m -> [32m23698[m bytes
+ scripts/render.mjs                                 |  25 [32m+[m
+ src/.DS_Store                                      | Bin [31m6148[m -> [32m0[m bytes
+ src/data/content.js                                | 187 [32m++[m[31m----[m
+ src/data/skill-icons.js                            |  44 [32m++[m
+ src/integrated-motion.js                           |  86 [32m+++[m
+ src/main.js                                        | 305 [32m++++[m[31m-----[m
+ src/sections/render.js                             | 313 [32m++[m[31m-------[m
+ src/style.css                                      | 747 [32m++++++++++++[m[31m---------[m
+ vite.config.js                                     |  10 [32m+[m[31m-[m
+ 96 files changed, 1366 insertions(+), 1199 deletions(-)
