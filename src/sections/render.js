@@ -42,7 +42,7 @@ export function renderSite(lang) {
  <div class="hero-grid"><canvas class="field-canvas hero-field" data-field="hero" aria-hidden="true"></canvas>
  <div class="hero-copy"><p class="hero-role hero-enter"><span class="accent-mark">[</span> ${t.heroKicker} <span class="accent-mark">]</span></p><p class="hero-name hero-enter">${local(profile.name)}</p>
  <h1 class="hero-title">${t.hero.map((line,i)=>`<span class="line"><span class="line-inner ${i===1?'outline-text':''}">${line}</span></span>`).join('')}</h1>
- <p class="hero-sub hero-enter">${t.heroSub}</p><div class="hero-actions hero-enter"><a class="button primary magnetic" href="#projects">${t.workCta} ${down}</a><a class="button secondary magnetic" href="${a+profile.resume}" download>${t.cv} ${down}</a></div>
+ <p class="hero-sub hero-enter">${t.heroSub}</p><div class="hero-actions hero-enter"><a class="button primary magnetic" href="#projects">${t.workCta} ${down}</a></div>
  <div class="hero-socials hero-enter" aria-label="${lang==='fa'?'راه‌های ارتباطی':'Contact and profiles'}">${socialLinks}</div>
  </div>
  <div class="portrait-wrap hero-enter"><div class="portrait-panel"><span class="portrait-border" aria-hidden="true"></span><span class="frame-corner tl"></span><span class="frame-corner br"></span><div class="portrait-inner"><img src="${a+profile.avatar}" alt="${t.portrait}" width="640" height="640" fetchpriority="high"><div class="portrait-overlay" aria-hidden="true"></div></div><div class="portrait-index mono" dir="ltr"><span>FIG. 01</span><span>WEB / 04</span></div><div class="portrait-label mono">${local(profile.location)}</div></div><div class="portrait-mark" aria-hidden="true"><span>✳</span></div><div class="portrait-chip" aria-hidden="true" dir="ltr"><i></i> UI / CODE / SEO</div></div>
